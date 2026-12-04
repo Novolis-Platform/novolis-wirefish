@@ -10,7 +10,7 @@ This repository is a public redirect for the former `novolis-wirefish` / `Frank.
 dotnet add package Novolis.Transports.WireFish
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`), Npcap (Windows) or libpcap for live capture, GitHub Packages auth for `Novolis.*`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`), Npcap (Windows) or libpcap for live capture, GitHub Packages auth for `Novolis.*`.
 
 Configure GPR once from a sibling `novolis-governance` checkout:
 

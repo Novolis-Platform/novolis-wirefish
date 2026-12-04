@@ -14,7 +14,7 @@ Live packet capture for .NET using SharpPcap, with DI-friendly handlers and Novo
 dotnet add package Frank.WireFish
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download), libpcap-compatible driver (Npcap on Windows).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download), libpcap-compatible driver (Npcap on Windows).
 
 ## Quick start
 
