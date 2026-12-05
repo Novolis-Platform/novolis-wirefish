@@ -1,3 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <PackageId>Frank.WireFish</PackageId>
@@ -14,8 +15,6 @@
   <ItemGroup>
     <LibraryReference Include="Novolis.Messaging.Channels" />
     <PackageReference Include="Bitvantage.Ethernet.OuiDatabase" />
-    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
     <PackageReference Include="SharpPcap" />
   </ItemGroup>
 </Project>
